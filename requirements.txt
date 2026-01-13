@@ -1,0 +1,29 @@
+# Core Framework
+fastapi
+uvicorn[standard]
+pydantic
+pydantic-settings
+
+# LangGraph
+langgraph
+langchain
+langchain-core
+
+# Vector Store & Embeddings
+chromadb
+sentence-transformers
+
+# Utilities
+python-dotenv
+numpy
+
+# Testing
+pytest
+pytest-asyncio
+httpx
+
+# Type hints
+typing-extensions
+
+# Optional: per visualizzazione grafo
+# graphviz>=0.20.1
