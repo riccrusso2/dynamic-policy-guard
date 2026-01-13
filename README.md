@@ -83,7 +83,7 @@ ChromaDB è leggero, non richiede server separati e si integra bene con sentence
 
 ### Perché all-MiniLM-L6-v2?
 
-È un buon compromesso tra dimensioni (80MB) e qualità degli embeddings. Funziona bene per testi brevi come le nostre policy. 
+È un buon compromesso tra dimensioni e qualità degli embeddings. Funziona bene per testi brevi come le nostre policy. 
 
 ### Pattern Strategy per le azioni
 
@@ -93,6 +93,6 @@ Ogni azione (REDACT, HASH, etc.) è una classe separata che implementa un'interf
 ## Testing
 
 ```bash
-pytest tests/ -v
+python examples/test_requests.py
 ```
 
